@@ -56,7 +56,7 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <p>Radio T&uuml;rkiye &middot; last updated <time datetime="2026-11-10">November 10, 2026</time></p>
+  <p>Radio T&uuml;rkiye &middot; last updated <time datetime="2026-12-07">December 7, 2026</time></p>
 </header>
 
 <section class="card">
@@ -121,9 +121,10 @@
   <p id="network">Radio T&uuml;rkiye makes network connections to the following endpoints:</p>
   <ul>
     <li><strong>Radio station stream URLs</strong> — Direct connections to radio broadcasters&rsquo; streaming servers (HTTP/HTTPS). The content is provided and controlled by the respective broadcasters. The developer has no control over, and assumes no responsibility for, the content or privacy practices of these third-party streaming servers.</li>
-    <li><strong>Station artwork images</strong> — Loaded from remote URLs via Coil image loader. These images are hosted on third-party CDNs controlled by the broadcasters or station directory services.</li>
-    <li><strong>Station list API</strong> — A Retrofit GET call to fetch the station list on launch. If the server is unreachable, the app falls back to a local bundled station list.</li>
-    <li><strong>Station catalogue and directory</strong> — Requests to the developer’s own Cloudflare Worker at <code>radio-catalogs-api.daoudzd.workers.dev</code>, which serves the optional &ldquo;Add stations&rdquo; directory and any catalogue stations. These requests carry no identifier for you or your device — only a signature proving the request came from the app.</li>
+    <li><strong>Station artwork images</strong> — The logos of the built-in stations ship inside the app. Logos for directory and catalogue stations come from the developer&rsquo;s Cloudflare Worker described below.</li>
+    <li><strong>Station list</strong> — The station list ships inside the app. The app also looks up an older station-list address, <code>api.radiomaroc.app</code>, which is no longer in service; that lookup carries no information about you.</li>
+    <li><strong>Google Play In-App Review</strong> — After you have used the app for a while, Google Play may show its own rating card. Any rating or review you leave goes to Google Play under your Google account and is governed by Google&rsquo;s privacy policy; the developer only sees it as a public review on the store.</li>
+    <li><strong>Station catalogue and directory</strong> — Requests to the developer’s own Cloudflare Worker at <code>radio-catalogs-api.daoudzd.workers.dev</code>, which serves the optional &ldquo;Add stations&rdquo; directory, any catalogue stations, and backup stream addresses used when a station&rsquo;s usual address stops working. These requests carry no identifier for you or your device — only a signature proving the request came from the app. Like any web server, Cloudflare sees the IP address the request comes from in order to answer it; the developer does not log or store it.</li>
     <li><strong>Google Mobile Ads (AdMob)</strong> — From 1 March 2027 the app requests ads from Google&rsquo;s ad servers. Google receives the advertising ID, coarse device and network information, and ad interaction events. Before that date the SDK is never initialised and contacts nothing.</li>
   </ul>
   <p>Apart from the AdMob SDK described above, the app contains <strong>no analytics SDKs, no crash-reporting SDKs, and no social or attribution SDKs</strong>. All other third-party libraries used (Media3 ExoPlayer, Retrofit, OkHttp, Coil, Room) operate strictly within the scope described above and do not transmit data to the developer or to third parties beyond what is explicitly described.</p>
